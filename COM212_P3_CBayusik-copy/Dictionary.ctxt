@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=Dictionary
+comment1.params=
+comment1.target=Dictionary()
+comment2.params=cmd
+comment2.target=void\ command(java.lang.String)
+comment3.params=key\ value
+comment3.target=void\ insert(java.lang.String,\ java.lang.String)
+comment4.params=key
+comment4.target=void\ search(java.lang.String)
+comment5.params=v
+comment5.target=void\ printDic(BSTNode)
+numComments=6

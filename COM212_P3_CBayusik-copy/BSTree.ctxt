@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=BSTree
+comment1.params=
+comment1.target=int\ size()
+comment2.params=
+comment2.target=boolean\ isEmpty()
+comment3.params=v\ key\ value
+comment3.target=void\ insert(BSTNode,\ java.lang.String,\ java.lang.String)
+comment4.params=v\ key
+comment4.target=BSTNode\ search(BSTNode,\ java.lang.String)
+numComments=5
